@@ -11,6 +11,12 @@
 - 驗證成功後可訂閱所需的資料服務主題(Topic)，當資料有更新時即會收到最新資料。
 - MQTT使用方式可參考 MQTT範例程式碼。
 
+### API setting
+From local, the Client ID and APP key are set in environment variables:
+```shell
+TDX_APP_KEY=xxx
+TDX_APP_ID=xxx
+```
 
 ## Appendix
 - API Service Info: https://tdx.transportdata.tw/api-service/swagger
